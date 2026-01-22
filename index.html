@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radwan Studio | Premium Video Editing Services</title>
+<meta name="description" content="Radwan Studio offers premium video editing for YouTube, social ads, real estate, and shorts/reels. Fast delivery, cinematic results, high retention edits.">
+<meta property="og:title" content="Radwan Studio | Premium Video Editing Services">
+<meta property="og:description" content="Premium video editing for YouTube, social ads, real estate, and shorts/reels.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-bg: #0B0B0B;
+            --secondary-bg: #141414;
+            --accent: #FF4C00; /* Tasty Edits Orange */
+            --accent-hover: #E64400;
+            --text-main: #FFFFFF;
+            --text-dim: #A0A0A0;
+            --border: rgba(255, 255, 255, 0.08);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Utility Classes */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            font-size: 1rem;
+        }
+        .btn-primary { background: var(--accent); color: white; box-shadow: 0 10px 20px rgba(255, 76, 0, 0.2); }
+        .btn-primary:hover { background: var(--accent-hover); transform: translateY(-3px); box-shadow: 0 15px 30px rgba(255, 76, 0, 0.3); }
+
+        /* Navbar */
+        .navbar {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            padding: 1.5rem 0; background: rgba(11, 11, 11, 0.8);
+            backdrop-filter: blur(15px); border-bottom: 1px solid var(--border);
+        }
+        .navbar .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: #fff; text-decoration: none; letter-spacing: -1px; }
+        .logo span { color: var(--accent); }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-dim); font-size: 0.95rem; font-weight: 500; transition: var(--transition); }
+        .nav-links a:hover { color: var(--accent); }
+
+        /* Hero Section */
+        #hero {
+            padding: 180px 0 100px;
+            text-align: center;
+            background: radial-gradient(circle at top center, #1a1a1a 0%, #0b0b0b 100%);
+        }
+        .hero-badge {
+            background: rgba(255, 76, 0, 0.1);
+            color: var(--accent);
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); font-weight: 800; line-height: 1.1; margin-bottom: 1.5rem; letter-spacing: -2px; }
+        h1 span { color: var(--accent); }
+        .hero-p { color: var(--text-dim); font-size: 1.2rem; max-width: 700px; margin: 0 auto 2.5rem; }
+
+        /* Services (Pillars) */
+        .services-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem; margin-top: -50px; position: relative; z-index: 10;
+        }
+        .service-card {
+            background: var(--secondary-bg);
+            border: 1px solid var(--border);
+            padding: 3rem 2rem;
+            border-radius: 24px;
+            text-align: left;
+            transition: var(--transition);
+        }
+        .service-card:hover { border-color: var(--accent); transform: translateY(-10px); }
+        .service-card i { font-size: 2rem; color: var(--accent); margin-bottom: 1.5rem; }
+        .service-card h3 { font-size: 1.4rem; margin-bottom: 1rem; }
+        .service-card p { color: var(--text-dim); font-size: 0.95rem; }
+
+        /* About Section - Updated for centering and size */
+        .about { padding: 120px 0; border-bottom: 1px solid var(--border); text-align: center; }
+        .about-grid { display: block; max-width: 900px; margin: 0 auto; }
+        .about-image { margin-bottom: 40px; }
+        .about-content { text-align: center; }
+
+        /* Portfolio */
+        .section-header { text-align: center; margin-bottom: 60px; }
+        .section-header h2 { font-size: 3rem; font-weight: 800; letter-spacing: -1px; }
+        .filter-nav { display: flex; justify-content: center; gap: 10px; margin-bottom: 40px; flex-wrap: wrap; }
+        .filter-btn {
+            background: var(--secondary-bg); border: 1px solid var(--border);
+            color: var(--text-main); padding: 0.8rem 1.8rem; border-radius: 50px;
+            cursor: pointer; font-weight: 600; transition: var(--transition);
+        }
+        .filter-btn.active, .filter-btn:hover { background: var(--accent); border-color: var(--accent); color: white; }
+        
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 20px; }
+        .project-item {
+            border-radius: 20px; overflow: hidden; background: var(--secondary-bg);
+            border: 1px solid var(--border); cursor: pointer; position: relative;
+        }
+        .project-video-preview { height: 220px; background: #000; display: flex; align-items: center; justify-content: center; transition: var(--transition); }
+.project-video-preview { background-size: cover; background-position: center; position: relative; }
+.project-video-preview::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.55), rgba(0,0,0,0.15));
+}
+.project-video-preview .play-btn {
+    position: relative;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.55);
+    border: 1px solid rgba(255,255,255,0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(6px);
+    transition: var(--transition);
+}
+.project-item:hover .project-video-preview .play-btn { transform: scale(1.06); }
+.project-video-preview .play-btn i { color: #fff; font-size: 1.2rem; margin-left: 2px; }
+
+        .project-item:hover .project-video-preview { opacity: 0.7; }
+        .project-details { padding: 1.5rem; }
+        .project-details span { color: var(--accent); font-size: 0.75rem; font-weight: 800; text-transform: uppercase; }
+        .project-details h4 { font-size: 1.2rem; margin-top: 0.5rem; }
+        /* Portfolio Hover Review Overlay */
+        .project-review-overlay{
+            position:absolute;
+            inset:0;
+            display:flex;
+            flex-direction:column;
+            justify-content:flex-end;
+            gap:10px;
+            padding:18px;
+            background: linear-gradient(to top, rgba(0,0,0,0.78), rgba(0,0,0,0.15));
+            opacity:0;
+            transition: var(--transition);
+            pointer-events:none;
+        }
+        .project-item:hover .project-review-overlay{ opacity:1; }
+        .project-review-overlay .overlay-stars{ color:#FFB800; font-weight:900; letter-spacing:1px; font-size:0.9rem; }
+        .project-review-overlay .overlay-quote{ color:#fff; font-size:0.92rem; line-height:1.5; }
+        .project-review-overlay .overlay-author{ color:rgba(255,255,255,0.75); font-size:0.82rem; font-weight:700; }
+
+
+
+        /* Reviews */
+        .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 1.5rem; }
+        .review-card {
+            background: var(--secondary-bg); border: 1px solid var(--border);
+            padding: 2.5rem; border-radius: 24px; display: none;
+        }
+        .review-card.visible { display: block; }
+        .stars { color: #FFB800; margin-bottom: 1rem; }
+        .review-text { font-size: 1.05rem; line-height: 1.7; color: var(--text-main); font-style: italic; }
+        .review-author { margin-top: 1.5rem; color: var(--accent); font-weight: 700; }
+
+        /* Form Section */
+        .inquiry-form { padding: 120px 0; background: #000; }
+        .form-box {
+            background: var(--secondary-bg); padding: 4rem; border-radius: 40px;
+            border: 1px solid var(--border); max-width: 800px; margin: 0 auto;
+        }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; color: var(--text-dim); font-size: 0.85rem; font-weight: 600; }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%; padding: 1.2rem; border-radius: 12px;
+            background: var(--primary-bg); border: 1px solid var(--border);
+            color: #fff; outline: none; font-family: inherit; font-size: 1rem;
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--accent); }
+
+        /* Footer */
+        footer { padding: 80px 0; text-align: center; border-top: 1px solid var(--border); color: var(--text-dim); }
+
+        /* Modal */
+        .project-page { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: var(--primary-bg); z-index: 2000; display: none; overflow-y: auto; padding: 60px 20px; }
+        .close-project { position: absolute; top: 30px; right: 30px; font-size: 3rem; cursor: pointer; color: var(--text-dim); }
+        .video-container { max-width: 1000px; margin: 0 auto 40px; border-radius: 24px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 30px 60px rgba(0,0,0,0.5); }
+        .video-container iframe { width: 100%; aspect-ratio: 16/9; display: block; }
+
+
+        /* Showreel (Hero) */
+        .showreel-card { max-width: 900px; margin: 2.2rem auto 0; border-radius: 28px; overflow: hidden; border: 1px solid var(--border); background: #000; cursor: pointer; box-shadow: 0 30px 60px rgba(0,0,0,0.5); }
+        .showreel-thumb { position: relative; height: 340px; display: flex; align-items: flex-end; }
+        .showreel-play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 78px; height: 78px; border-radius: 50%; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.18); display: grid; place-items: center; backdrop-filter: blur(10px); transition: var(--transition); }
+        .showreel-play i { color: #fff; font-size: 1.4rem; margin-left: 4px; }
+        .showreel-card:hover .showreel-play { transform: translate(-50%, -50%) scale(1.08); background: rgba(255, 76, 0, 0.22); border-color: rgba(255,76,0,0.55); }
+        .showreel-meta { width: 100%; padding: 22px; display: flex; flex-direction: column; gap: 6px; }
+        .showreel-label { display: inline-flex; width: fit-content; background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.12); padding: 6px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+        .showreel-title { font-size: 1.15rem; font-weight: 800; letter-spacing: -0.3px; }
+
+        /* Stats */
+        .stats-section { padding: 70px 0 30px; }
+        .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+        .stat-card { background: var(--secondary-bg); border: 1px solid var(--border); border-radius: 20px; padding: 1.4rem; text-align: center; }
+        .stat-num { font-size: 2rem; font-weight: 900; letter-spacing: -1px; }
+        .stat-label { color: var(--text-dim); font-size: 0.9rem; margin-top: 6px; font-weight: 600; }
+        .proof-note { text-align: center; color: var(--text-dim); font-size: 0.9rem; margin-top: 14px; }
+
+        /* Why */
+        .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; margin-top: 40px; }
+        .why-card { background: var(--secondary-bg); border: 1px solid var(--border); border-radius: 24px; padding: 2.2rem; transition: var(--transition); }
+        .why-card:hover { border-color: rgba(255,76,0,0.55); transform: translateY(-6px); }
+        .why-card i { font-size: 1.8rem; color: var(--accent); margin-bottom: 1rem; }
+        .why-card h3 { font-size: 1.25rem; margin-bottom: 0.6rem; }
+        .why-card p { color: var(--text-dim); font-size: 0.95rem; }
+
+        /* Agency Card (About) - Larger Size and Centered */
+        .agency-card { 
+            background: linear-gradient(180deg, rgba(255,76,0,0.12), rgba(20,20,20,1)); 
+            border: 1px solid rgba(255,255,255,0.10); 
+            border-radius: 40px; 
+            padding: 4rem 3rem; 
+            box-shadow: 0 30px 80px rgba(0,0,0,0.6); 
+            max-width: 850px; 
+            margin: 0 auto; 
+            text-align: left;
+        }
+        .agency-card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 30px; }
+        .agency-mark { font-weight: 900; letter-spacing: -1px; font-size: 2rem; }
+        .agency-mark span { color: var(--accent); }
+        .agency-sub { color: var(--text-dim); font-weight: 700; font-size: 1rem; }
+        .agency-points { list-style: none; display: grid; gap: 18px; margin: 0; padding: 0; }
+        .agency-points li { display: flex; gap: 15px; align-items: flex-start; color: #fff; font-size: 1.15rem; }
+        .agency-points i { color: var(--accent); margin-top: 5px; font-size: 1.2rem; }
+        .agency-badges { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 35px; }
+        .mini-badge { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.10); padding: 10px 18px; border-radius: 999px; color: #fff; font-weight: 700; font-size: 0.9rem; }
+
+        /* Sticky CTA */
+        .sticky-cta { position: fixed; right: 18px; bottom: 18px; z-index: 2500; display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 999px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 800; box-shadow: 0 14px 30px rgba(255, 76, 0, 0.25); transition: var(--transition); }
+        .sticky-cta:hover { transform: translateY(-3px); background: var(--accent-hover); }
+        .sticky-cta-icon { width: 34px; height: 34px; border-radius: 50%; background: rgba(0,0,0,0.2); display: grid; place-items: center; }
+        .sticky-cta-text { font-size: 0.95rem; }
+
+        @media (max-width: 900px) {
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .showreel-thumb { height: 240px; }
+            .sticky-cta-text { display: none; }
+            .sticky-cta { padding: 12px; }
+            .agency-card { padding: 2.5rem 1.5rem; }
+            .agency-mark { font-size: 1.5rem; }
+        }
+
+
+        /* Portfolio thumbnails */
+        .project-video-preview[data-video-id] { background-size: cover; background-position: center; position: relative; }
+        .project-video-preview[data-video-id]::after {
+            content: "";
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.65), rgba(0,0,0,0.15));
+        }
+        .project-video-preview[data-video-id]::before {
+            content: "\f04b"; /* fa-play */
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            width: 62px; height: 62px;
+            border-radius: 50%;
+            display: grid; place-items: center;
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.18);
+            z-index: 2;
+            color: #fff;
+            transition: var(--transition);
+            padding-left: 3px;
+        }
+        .project-item:hover .project-video-preview[data-video-id]::before {
+            transform: translate(-50%, -50%) scale(1.08);
+            background: rgba(255, 76, 0, 0.22);
+            border-color: rgba(255,76,0,0.55);
+        }
+        .project-video-preview i { position: relative; z-index: 3; }
+
+        /* Scroll Reveal */
+        .reveal { opacity: 0; transform: translateY(30px); transition: 1s ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        @media (max-width: 768px) {
+            .form-box { padding: 2rem; }
+            h1 { font-size: 3rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Radwan Studio", "description": "Premium video editing services for YouTube, social ads, real estate, and shorts/reels.", "areaServed": "Worldwide", "url": "", "image": "og-image.jpg"}</script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">RADWAN<span>STUDIO</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact" class="btn btn-primary" style="padding: 0.6rem 1.5rem;">Hire Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <div class="container">
+            <div class="reveal">
+                <span class="hero-badge">Performance-Driven Video Editing Agency</span>
+                <h1>We Help Brands <span>Scale</span><br>With High‑Converting Video Content.</h1>
+                <p class="hero-p">Radwan Studio is a full‑service video editing agency focused on <strong>retention</strong>, <strong>conversion</strong>, and <strong>brand consistency</strong>—from YouTube long‑form to paid social ads and short‑form reels.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="#contact" class="btn btn-primary">Get a Quote</a>
+                    <a href="#portfolio" class="btn" style="background: var(--secondary-bg); color: white; border: 1px solid var(--border);">See Our Work</a>
+                    <button class="btn" onclick="openShowreel()" style="background: transparent; border: 1px solid var(--accent); color: var(--accent);">Watch Showreel</button>
+                </div>
+                <div class="showreel-card reveal" onclick="openShowreel()" role="button" aria-label="Watch agency showreel">
+                    <div class="showreel-thumb" data-video-id="r2neEz8ZAVw">
+                        <div class="showreel-play"><i class="fas fa-play"></i></div>
+                        <div class="showreel-meta">
+                            <span class="showreel-label">Agency Intro</span>
+                            <div class="showreel-title">60s Showreel — Watch how we edit for results</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="services-grid">
+            <div class="service-card reveal" onclick="openPortfolio('youtube')">
+                <i class="fab fa-youtube"></i>
+                <h3>YouTube</h3>
+                <p>Story-driven editing for long-form content that keeps viewers engaged.</p>
+            </div>
+            <div class="service-card reveal" onclick="openPortfolio('meta')">
+                <i class="fab fa-facebook"></i>
+                <h3>Social Ads</h3>
+                <p>High-ROAS video ads for Meta, TikTok, and Instagram campaigns.</p>
+            </div>
+            <div class="service-card reveal" onclick="openPortfolio('realestate')">
+                <i class="fas fa-home"></i>
+                <h3>Real Estate</h3>
+                <p>Cinematic property tours that help sell luxury listings faster.</p>
+            </div>
+            <div class="service-card reveal" onclick="openPortfolio('shorts')">
+                <i class="fas fa-bolt"></i>
+                <h3>Shorts/Reels</h3>
+                <p>Fast-paced, viral-style short content with engaging captions.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <section class="stats-section" id="proof">
+        <div class="container">
+            <div class="stats-grid reveal">
+                <div class="stat-card">
+                    <div class="stat-num">120+</div>
+                    <div class="stat-label">Videos Delivered</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">30+</div>
+                    <div class="stat-label">Brands Served</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">Millions</div>
+                    <div class="stat-label">Views Generated</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">6+ mo</div>
+                    <div class="stat-label">Avg. Client Retention</div>
+                </div>
+            </div>
+            <div class="proof-note reveal">Numbers vary by niche and channel size—our focus is measurable improvement and consistent delivery.</div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <div class="agency-card">
+                        <div class="agency-card-top">
+                            <div class="agency-mark">RADWAN<span>STUDIO</span></div>
+                            <div class="agency-sub">Video Editing Agency</div>
+                        </div>
+                        <ul class="agency-points">
+                            <li><i class="fas fa-check"></i> Retention‑first YouTube edits</li>
+                            <li><i class="fas fa-check"></i> High‑ROAS ads (Meta / TikTok)</li>
+                            <li><i class="fas fa-check"></i> Shorts/Reels with captions</li>
+                            <li><i class="fas fa-check"></i> Real estate cinematic tours</li>
+                        </ul>
+                        <div class="agency-badges">
+                            <span class="mini-badge">Fast Turnaround</span>
+                            <span class="mini-badge">Dedicated QC</span>
+                            <span class="mini-badge">Clear Communication</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <a href="#contact" class="btn btn-primary">Work With Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why" id="why" style="padding: 100px 0; border-bottom: 1px solid var(--border);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Why Agencies Choose Us</h2>
+                <p class="hero-p" style="max-width: 820px; margin: 14px auto 0;">You’re not hiring “a video editor”—you’re hiring a team that understands content strategy, pacing, and performance.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card reveal">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Edit for results</h3>
+                    <p>We optimize for retention, watch time, CTR, and conversion—not just flashy transitions.</p>
+                </div>
+                <div class="why-card reveal">
+                    <i class="fas fa-layer-group"></i>
+                    <h3>System + consistency</h3>
+                    <p>Brand guidelines, templates, and a repeatable workflow so every video feels “on brand.”</p>
+                </div>
+                <div class="why-card reveal">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Fast turnaround</h3>
+                    <p>Clear timelines, rapid revisions, and a reliable delivery process you can scale with.</p>
+                </div>
+                <div class="why-card reveal">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Quality control</h3>
+                    <p>Dedicated QC pass for pacing, captions, audio leveling, and platform specs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="portfolio" id="portfolio" style="padding: 100px 0;">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Selected Works</h2>
+            </div>
+            <div class="filter-nav reveal">
+                <button class="filter-btn active" id="btn-all" onclick="filterGallery('all')">All Projects</button>
+                <button class="filter-btn" id="btn-youtube" onclick="filterGallery('youtube')">YouTube</button>
+                <button class="filter-btn" id="btn-meta" onclick="filterGallery('meta')">Ads</button>
+                <button class="filter-btn" id="btn-realestate" onclick="filterGallery('realestate')">Real Estate</button>
+                <button class="filter-btn" id="btn-shorts" onclick="filterGallery('shorts')">Shorts</button>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- NOTE: Only first 4 are shown by default. Click "See More Work" to reveal the rest. -->
+                <div class="project-item reveal" data-type="youtube" onclick="viewProject('https://www.youtube.com/embed/dQw4w9WgXcQ', 'Premium Vlog Edit')">
+                    <div class="project-video-preview" data-video-id="dQw4w9WgXcQ"><i class="fab fa-youtube" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>YouTube</span>
+                        <h4>High-End Storytelling</h4>
+                    </div>
+                </div>
+                <!-- Add more project items here -->
+                <div class="project-item reveal" data-type="youtube" onclick="viewProject('https://www.youtube.com/embed/XiO_8WbZhbY', 'YouTube Edit #1')" data-featured="1" data-review-key="guy1">
+                    <div class="project-video-preview" data-video-id="XiO_8WbZhbY"><i class="fab fa-youtube" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>YouTube</span>
+                        <h4>YouTube Edit #1</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="youtube" onclick="viewProject('https://www.youtube.com/embed/s9_xckx7P3c', 'YouTube Edit #2')" data-featured="1" data-review-key="guy1">
+                    <div class="project-video-preview" data-video-id="s9_xckx7P3c"><i class="fab fa-youtube" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>YouTube</span>
+                        <h4>YouTube Edit #2</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="youtube" onclick="viewProject('https://www.youtube.com/embed/87ghGd6jp_I', 'YouTube Edit #3')">
+                    <div class="project-video-preview" data-video-id="87ghGd6jp_I"><i class="fab fa-youtube" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>YouTube</span>
+                        <h4>YouTube Edit #3</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="youtube" onclick="viewProject('https://www.youtube.com/embed/1P-6ObFr8_s', 'YouTube Edit #4')" data-featured="1" data-review-key="guy1">
+                    <div class="project-video-preview" data-video-id="1P-6ObFr8_s"><i class="fab fa-youtube" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>YouTube</span>
+                        <h4>YouTube Edit #4</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="youtube" onclick="viewProject('https://www.youtube.com/embed/7jqAI3P3dtA', 'YouTube Edit #5')">
+                    <div class="project-video-preview" data-video-id="7jqAI3P3dtA"><i class="fab fa-youtube" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>YouTube</span>
+                        <h4>YouTube Edit #5</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="youtube" onclick="viewProject('https://www.youtube.com/embed/az1Zh-FNSno', 'YouTube Edit #6')">
+                    <div class="project-video-preview" data-video-id="az1Zh-FNSno"><i class="fab fa-youtube" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>YouTube</span>
+                        <h4>YouTube Edit #6</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="realestate" onclick="viewProject('https://www.youtube.com/embed/3MjD2noj1ac', 'Property Tour #1')">
+                    <div class="project-video-preview" data-video-id="3MjD2noj1ac"><i class="fas fa-home" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Real Estate</span>
+                        <h4>Property Tour #1</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="realestate" onclick="viewProject('https://www.youtube.com/embed/1LGIoH_Vkq8', 'Property Tour #2')">
+                    <div class="project-video-preview" data-video-id="1LGIoH_Vkq8"><i class="fas fa-home" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Real Estate</span>
+                        <h4>Property Tour #2</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="realestate" onclick="viewProject('https://www.youtube.com/embed/yjjRFQAT51g', 'Property Tour #3')">
+                    <div class="project-video-preview" data-video-id="yjjRFQAT51g"><i class="fas fa-home" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Real Estate</span>
+                        <h4>Property Tour #3</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="realestate" onclick="viewProject('https://www.youtube.com/embed/NhAtKXusJDs', 'Property Tour #4')">
+                    <div class="project-video-preview" data-video-id="NhAtKXusJDs"><i class="fas fa-home" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Real Estate</span>
+                        <h4>Property Tour #4</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="realestate" onclick="viewProject('https://www.youtube.com/embed/KU-L0P9xtDM', 'Property Tour #5')">
+                    <div class="project-video-preview" data-video-id="KU-L0P9xtDM"><i class="fas fa-home" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Real Estate</span>
+                        <h4>Property Tour #5</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="meta" onclick="viewProject('https://www.youtube.com/embed/BwwXt1JzPrc', 'Meta Ad #1')">
+                    <div class="project-video-preview" data-video-id="BwwXt1JzPrc"><i class="fab fa-facebook" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Ads</span>
+                        <h4>Meta Ad #1</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="meta" onclick="viewProject('https://www.youtube.com/embed/TYnN2uS9jvk', 'Meta Ad #2')">
+                    <div class="project-video-preview" data-video-id="TYnN2uS9jvk"><i class="fab fa-facebook" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Ads</span>
+                        <h4>Meta Ad #2</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="meta" onclick="viewProject('https://www.youtube.com/embed/4i3fw0td_Yo', 'Meta Ad #3')">
+                    <div class="project-video-preview" data-video-id="4i3fw0td_Yo"><i class="fab fa-facebook" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Ads</span>
+                        <h4>Meta Ad #3</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="meta" onclick="viewProject('https://www.youtube.com/embed/jduR3qVIhbw', 'Meta Ad #4')">
+                    <div class="project-video-preview" data-video-id="jduR3qVIhbw"><i class="fab fa-facebook" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Ads</span>
+                        <h4>Meta Ad #4</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="meta" onclick="viewProject('https://www.youtube.com/embed/Ul4jfFtPmA0', 'Meta Ad #5')">
+                    <div class="project-video-preview" data-video-id="Ul4jfFtPmA0"><i class="fab fa-facebook" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Ads</span>
+                        <h4>Meta Ad #5</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="meta" onclick="viewProject('https://www.youtube.com/embed/VqE6luMtN0E', 'Meta Ad #6')">
+                    <div class="project-video-preview" data-video-id="VqE6luMtN0E"><i class="fab fa-facebook" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Ads</span>
+                        <h4>Meta Ad #6</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="meta" onclick="viewProject('https://www.youtube.com/embed/mminR_ltM5M', 'Meta Ad #7')">
+                    <div class="project-video-preview" data-video-id="mminR_ltM5M"><i class="fab fa-facebook" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Ads</span>
+                        <h4>Meta Ad #7</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="shorts" onclick="viewProject('https://www.youtube.com/embed/cubOENE_1OM', 'Shorts/Reels #1')">
+                    <div class="project-video-preview" data-video-id="cubOENE_1OM"><i class="fas fa-bolt" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Shorts</span>
+                        <h4>Shorts/Reels #1</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="shorts" onclick="viewProject('https://www.youtube.com/embed/iJRbSrEGdyE', 'Shorts/Reels #2')">
+                    <div class="project-video-preview" data-video-id="iJRbSrEGdyE"><i class="fas fa-bolt" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Shorts</span>
+                        <h4>Shorts/Reels #2</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="shorts" onclick="viewProject('https://www.youtube.com/embed/ucJRiGq6nxU', 'Shorts/Reels #3')">
+                    <div class="project-video-preview" data-video-id="ucJRiGq6nxU"><i class="fas fa-bolt" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Shorts</span>
+                        <h4>Shorts/Reels #3</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="shorts" onclick="viewProject('https://www.youtube.com/embed/8h3qu7somUo', 'Shorts/Reels #4')">
+                    <div class="project-video-preview" data-video-id="8h3qu7somUo"><i class="fas fa-bolt" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Shorts</span>
+                        <h4>Shorts/Reels #4</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="shorts" onclick="viewProject('https://www.youtube.com/embed/3IbR2LOVPxo', 'Shorts/Reels #5')">
+                    <div class="project-video-preview" data-video-id="3IbR2LOVPxo"><i class="fas fa-bolt" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Shorts</span>
+                        <h4>Shorts/Reels #5</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="shorts" onclick="viewProject('https://www.youtube.com/embed/rVe8bYPwlSo', 'Shorts/Reels #6')">
+                    <div class="project-video-preview" data-video-id="rVe8bYPwlSo"><i class="fas fa-bolt" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Shorts</span>
+                        <h4>Shorts/Reels #6</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="shorts" onclick="viewProject('https://www.youtube.com/embed/JM0-0DF0rSQ', 'Shorts/Reels #7')">
+                    <div class="project-video-preview" data-video-id="JM0-0DF0rSQ"><i class="fas fa-bolt" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Shorts</span>
+                        <h4>Shorts/Reels #7</h4>
+                    </div>
+                </div>
+                <div class="project-item reveal" data-type="shorts" onclick="viewProject('https://www.youtube.com/embed/8xGp7JdTP0Q', 'Shorts/Reels #8')">
+                    <div class="project-video-preview" data-video-id="8xGp7JdTP0Q"><i class="fas fa-bolt" style="font-size: 3rem; color: var(--accent);"></i></div>
+                    <div class="project-details">
+                        <span>Shorts</span>
+                        <h4>Shorts/Reels #8</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+            <div style="text-align: center; margin-top: 40px;" class="reveal">
+                <button class="btn" id="seeMoreWorkBtn" onclick="revealMoreWork()" style="background: transparent; border: 1px solid var(--accent); color: var(--accent);">See More</button>
+            </div>
+<section class="reviews" id="reviews" style="padding: 100px 0; background: var(--secondary-bg);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>What Clients Say</h2>
+            </div>
+            <div class="review-grid" id="reviewGrid">
+                <!-- First 3 visible (Realistic Hand-picked) -->
+                <div class="review-card reveal visible">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Radwan Studio helped us improve YouTube retention with sharper pacing, stronger story beats, and clean sound design."</p>
+                    <div class="review-author">YouTube Channel Operator</div>
+                </div>
+                <div class="review-card reveal visible">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Their performance creatives delivered a lower CPA than our previous campaigns. Fast turnaround and strong iterations."</p>
+                    <div class="review-author">Performance Marketing Lead</div>
+                </div>
+                <div class="review-card reveal visible">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Reliable agency workflow: fast turnaround, clean revisions, and consistent quality across every deliverable."</p>
+                    <div class="review-author">Brand Manager</div>
+                </div>
+
+                <!-- More realistic reviews -->
+                <script>
+                    const grid = document.getElementById('reviewGrid');
+                    const authors = ["Content Strategist", "Business Consultant", "Tech Startup Founder", "Luxury Realtor", "Fitness Influencer"];
+                    const quotes = [
+                        "Consistently delivers high-quality work. He is our go-to editor for all short-form content.",
+                        "Understands the brief perfectly and always adds a creative touch that makes the video better.",
+                        "Great eye for detail and very responsive. Made the whole process stress-free.",
+                        "If you need a team that understands viral hooks, Radwan Studio is the right choice.",
+                        "Professional, punctual, and highly skilled in motion graphics."
+                    ];
+                    // Generated 15 more instead of 36 to keep it realistic
+                    for(let i=0; i<15; i++) {
+                        const author = authors[i % authors.length];
+                        const quote = quotes[i % quotes.length];
+                        grid.innerHTML += `
+                            <div class="review-card reveal">
+                                <div class="stars">★★★★★</div>
+                                <p class="review-text">"${quote}"</p>
+                                <div class="review-author">${author}</div>
+                            </div>
+                        `;
+                    }
+                </script>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <button class="btn" id="loadMoreBtn" onclick="loadMoreReviews()" style="background: transparent; border: 1px solid var(--accent); color: var(--accent);">Load More Reviews</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="inquiry-form" id="contact">
+        <div class="container">
+            <div class="form-box reveal">
+                <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 1rem;">Ready to Grow?</h2>
+                <p style="text-align: center; color: var(--text-dim); margin-bottom: 3rem;">Tell me about your project and let's create something epic.</p>
+                
+                <form id="quoteForm" action="https://formspree.io/f/xrezjqzw" method="POST">
+                    <div class="form-group">
+                        <label>YOUR NAME</label>
+                        <input type="text" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label>EMAIL ADDRESS</label>
+                        <input type="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>MOBILE NUMBER</label>
+                        <input type="tel" name="phone" id="phoneInput" placeholder="+20 10 1234 5678" pattern="^[0-9+()\-\s]{7,20}$" required>
+                        <div class="error-text" id="phone-error" style="color: var(--accent); font-size: 0.8rem; margin-top: 5px; display: none;">Please enter a valid phone number.</div>
+                    </div>
+<div class="form-group">
+                        <label>SERVICE NEEDED</label>
+                        <select name="service" id="project-select" onchange="toggleOtherField()">
+                            <option value="youtube">YouTube Editing</option>
+                            <option value="meta">Social Media Ads</option>
+                            <option value="realestate">Real Estate Video</option>
+                            <option value="shorts">Shorts/Reels/TikTok</option>
+                            <option value="other">Other (Please specify)</option>
+                        </select>
+                    </div>
+                    <!-- New "Other" Field -->
+                    <div class="form-group" id="other-service-container" style="display: none;">
+                        <label>SPECIFY VIDEO TYPE</label>
+                        <input type="text" name="custom_service" id="custom-service-input" placeholder="e.g. Wedding, Documentary, Music Video...">
+                    </div>
+
+                    <div class="form-group">
+                        <label>BUDGET ($)</label>
+                        <input type="number" name="budget" id="budgetInput" placeholder="Min $1,000" required>
+                        <div class="error-text" id="budget-error" style="color: var(--accent); font-size: 0.8rem; margin-top: 5px; display: none;">Minimum project budget is $1,000.</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>MESSAGE</label>
+
+                        <!-- Draft (user writes here) -->
+                        <textarea name="message_draft" id="messageDraft" rows="5" placeholder="Tell me about your goals..." required></textarea>
+
+                        <!-- AI rewrite controls -->
+                        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top: 12px; align-items:center;">
+                            <select id="aiTone" style="flex:1; min-width: 180px;">
+                                <option value="professional">Tone: Professional</option>
+                                <option value="friendly">Tone: Friendly</option>
+                                <option value="direct">Tone: Direct</option>
+                                <option value="premium">Tone: Premium</option>
+                            </select>
+                            <select id="aiLength" style="flex:1; min-width: 180px;">
+                                <option value="concise">Length: Concise</option>
+                                <option value="balanced" selected>Length: Balanced</option>
+                                <option value="detailed">Length: Detailed</option>
+                            </select>
+                            <button type="button" class="btn" id="aiRewriteBtn" onclick="rewriteMessageWithAI()" style="background: transparent; border: 1px solid var(--accent); color: var(--accent); padding: 0.9rem 1.4rem;">
+                                <i class="fas fa-wand-magic-sparkles"></i> Improve with AI
+                            </button>
+                        </div>
+
+                        <!-- AI output -->
+                        <div id="aiOutputBox" style="display:none; margin-top: 14px; border: 1px solid var(--border); border-radius: 14px; padding: 14px; background: rgba(255,255,255,0.03);">
+                            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+                                <strong style="color: var(--text-main);">AI Suggested Message</strong>
+                                <span id="aiStatus" style="color: var(--text-dim); font-size: 0.9rem;"></span>
+                            </div>
+                            <textarea id="messageEnhanced" rows="6" style="margin-top: 10px;" placeholder="AI suggestion will appear here..."></textarea>
+
+                            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top: 12px;">
+                                <button type="button" class="btn btn-primary" onclick="useEnhancedMessage()" style="padding: 0.9rem 1.4rem;">
+                                    Use This Message
+                                </button>
+                                <button type="button" class="btn" onclick="editDraftAgain()" style="background: transparent; border: 1px solid var(--border); color: white; padding: 0.9rem 1.4rem;">
+                                    Edit Draft
+                                </button>
+                            </div>
+
+                            <p style="margin-top:10px; color: var(--text-dim); font-size: 0.85rem;">
+                                Tip: You can click “Improve with AI” again after editing to generate a new version.
+                            </p>
+                        </div>
+
+                        <!-- Final message submitted (Formspree reads this) -->
+                        <input type="hidden" name="message" id="finalMessageInput">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div class="project-page" id="projectModal">
+        <span class="close-project" onclick="closeProject()">&times;</span>
+        <div class="video-container"><iframe id="projectVideo" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div style="text-align:center">
+            <h2 id="modalTitle" style="font-size: 2rem; margin-bottom: 1.5rem;">Project Title</h2>
+            <button class="btn btn-primary" onclick="scrollToContact()">Get Quote For Similar Project</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 RADWAN STUDIO. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <a href="#contact" class="sticky-cta" aria-label="Get a Quote">
+        <span class="sticky-cta-icon"><i class="fas fa-paper-plane"></i></span>
+        <span class="sticky-cta-text">Get a Quote</span>
+    </a>
+
+    <script>
+        
+        // =========================
+        // Contact Form Enhancements
+        // =========================
+
+        // 1) Phone validation (simple)
+        const phoneInput = document.getElementById('phoneInput');
+        const phoneError = document.getElementById('phone-error');
+        if (phoneInput) {
+            phoneInput.addEventListener('input', function () {
+                const ok = /^[0-9+()\-\s]{7,20}$/.test(this.value.trim());
+                phoneError.style.display = (this.value.trim() !== "" && !ok) ? 'block' : 'none';
+            });
+        }
+
+        // 2) AI message rewriting (requires a tiny backend endpoint to keep your API key secret)
+        // IMPORTANT: Do NOT put your OpenAI API key in this HTML. Keep it on the server.
+        // Default endpoint (you can host it on Netlify/Vercel/etc.)
+        const AI_REWRITE_ENDPOINT = "/api/rewrite";
+
+        let aiAccepted = false;
+
+        function setAiLoading(isLoading, text) {
+            const btn = document.getElementById('aiRewriteBtn');
+            const status = document.getElementById('aiStatus');
+            if (!btn || !status) return;
+
+            btn.disabled = isLoading;
+            btn.style.opacity = isLoading ? "0.7" : "1";
+            status.textContent = text || "";
+        }
+
+        function showAiBox() {
+            const box = document.getElementById('aiOutputBox');
+            if (box) box.style.display = 'block';
+        }
+
+        async function rewriteMessageWithAI() {
+            const draftEl = document.getElementById('messageDraft');
+            const toneEl = document.getElementById('aiTone');
+            const lenEl = document.getElementById('aiLength');
+            const box = document.getElementById('aiOutputBox');
+            const outEl = document.getElementById('messageEnhanced');
+
+            if (!draftEl || !toneEl || !lenEl || !outEl || !box) return;
+
+            const draft = (draftEl.value || "").trim();
+            if (!draft) {
+                showAiBox();
+                outEl.value = "Please write a quick draft message first, then click “Improve with AI”.";
+                return;
+            }
+
+            showAiBox();
+            setAiLoading(true, "Generating…");
+            aiAccepted = false;
+
+            // Helpful context for the model (optional)
+            const service = document.getElementById('project-select')?.value || "";
+            const budget = document.getElementById('budgetInput')?.value || "";
+            const name = document.querySelector('input[name="name"]')?.value || "";
+            const email = document.querySelector('input[name="email"]')?.value || "";
+
+            try {
+                const res = await fetch(AI_REWRITE_ENDPOINT, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        draft,
+                        tone: toneEl.value,
+                        length: lenEl.value,
+                        context: { service, budget, name, email }
+                    })
+                });
+
+                if (!res.ok) {
+                    const t = await res.text();
+                    outEl.value = "AI rewrite endpoint error.\n\n" + t;
+                    setAiLoading(false, "Error");
+                    return;
+                }
+
+                const data = await res.json();
+                outEl.value = (data?.enhanced || "").trim() || "No enhanced text returned.";
+                setAiLoading(false, "Ready");
+            } catch (e) {
+                outEl.value = "Couldn’t reach the AI endpoint.\n\nIf you are running locally, make sure you have /api/rewrite set up on your hosting (Netlify/Vercel) and that you opened the site via http(s), not file://.";
+                setAiLoading(false, "Offline");
+            }
+        }
+
+        function useEnhancedMessage() {
+            const outEl = document.getElementById('messageEnhanced');
+            const draftEl = document.getElementById('messageDraft');
+            const finalEl = document.getElementById('finalMessageInput');
+            if (!outEl || !draftEl || !finalEl) return;
+
+            const enhanced = (outEl.value || "").trim();
+            if (!enhanced) return;
+
+            // Store final message (this is what will be submitted)
+            finalEl.value = enhanced;
+            aiAccepted = true;
+
+            // Optional: visually indicate acceptance by copying enhanced back into draft
+            draftEl.value = enhanced;
+
+            const status = document.getElementById('aiStatus');
+            if (status) status.textContent = "Selected ✓";
+        }
+
+        function editDraftAgain() {
+            aiAccepted = false;
+            const status = document.getElementById('aiStatus');
+            if (status) status.textContent = "";
+            document.getElementById('messageDraft')?.focus();
+        }
+
+        // 3) On submit: ensure the hidden "message" field is always filled (AI or draft)
+        const quoteForm = document.getElementById('quoteForm');
+        if (quoteForm) {
+            quoteForm.addEventListener('submit', function (e) {
+                const finalEl = document.getElementById('finalMessageInput');
+                const draftEl = document.getElementById('messageDraft');
+
+                if (finalEl && draftEl) {
+                    const draft = (draftEl.value || "").trim();
+                    const finalVal = (finalEl.value || "").trim();
+
+                    // If user didn't accept AI, send the draft as final
+                    if (!finalVal) finalEl.value = draft;
+
+                    // basic guard
+                    if (!finalEl.value.trim()) {
+                        e.preventDefault();
+                        draftEl.focus();
+                        return;
+                    }
+                }
+            });
+        }
+
+        // Toggle "Other" field visibility
+        function toggleOtherField() {
+            const select = document.getElementById('project-select');
+            const otherContainer = document.getElementById('other-service-container');
+            const customInput = document.getElementById('custom-service-input');
+            
+            if(select.value === 'other') {
+                otherContainer.style.display = 'block';
+                customInput.setAttribute('required', 'true');
+            } else {
+                otherContainer.style.display = 'none';
+                customInput.removeAttribute('required');
+            }
+        }
+
+        // Validation
+        const budgetInput = document.getElementById('budgetInput');
+        const budgetError = document.getElementById('budget-error');
+        budgetInput.addEventListener('input', function() {
+            if (this.value !== "" && this.value < 1000) budgetError.style.display = 'block';
+            else budgetError.style.display = 'none';
+        });
+
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            if (budgetInput.value < 1000) {
+                e.preventDefault();
+                budgetInput.focus();
+            }
+        });
+
+        // Portfolio & Reviews Logic
+        function loadMoreReviews() {
+            const hidden = document.querySelectorAll('.review-card:not(.visible)');
+            for(let i=0; i<6 && i<hidden.length; i++) hidden[i].classList.add('visible');
+            if(document.querySelectorAll('.review-card:not(.visible)').length === 0) document.getElementById('loadMoreBtn').style.display = 'none';
+        }
+
+        function filterGallery(type) {
+            const btns = document.querySelectorAll('.filter-btn');
+            btns.forEach(b => b.classList.remove('active'));
+            document.getElementById('btn-'+type).classList.add('active');
+
+            // In filtered views, always show all matching items.
+            if (type !== 'all') workExpanded = true;
+            else workExpanded = false;
+
+            applyWorkVisibility();
+
+            // Track filter usage
+            try {
+                const k = 'rs_filter_' + type;
+                const v = parseInt(localStorage.getItem(k) || '0', 10) + 1;
+                localStorage.setItem(k, String(v));
+            } catch(e) {}
+        }
+
+        function openPortfolio(type) {
+            filterGallery(type);
+            document.getElementById('project-select').value = type;
+            toggleOtherField(); // Update field visibility if "other" was clicked (though not in main service cards)
+            document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function viewProject(url, title) {
+            // Track opens locally
+            const id = getYouTubeIdFromEmbed(url) || title || 'unknown';
+            trackEvent('video_open_counts', id);
+            document.getElementById('projectVideo').src = withPlaybackParams(url);
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('projectModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProject() {
+            document.getElementById('projectModal').style.display = 'none';
+            document.getElementById('projectVideo').src = '';
+            document.body.style.overflow = 'auto';
+        }
+
+        function scrollToContact() {
+            closeProject();
+            setTimeout(() => document.getElementById('contact').scrollIntoView({ behavior: 'smooth' }), 300);
+        }
+
+// --- UX + Performance Enhancements (no design change) ---
+
+// Extract YouTube video ID from an embed URL
+function getYouTubeIdFromEmbed(url) {
+    try {
+        const m = String(url).match(/\/embed\/([^?&#"']+)/);
+        return m ? m[1] : null;
+    } catch (e) { return null; }
+}
+
+// Build an embed URL with playback params (robust for hosted + localhost)
+function withPlaybackParams(url) {
+    const base = String(url).split('#')[0];
+    const hasQuery = base.includes('?');
+    const params = new URLSearchParams(hasQuery ? base.split('?')[1] : '');
+
+    // Playback UX
+    params.set('autoplay', '1');
+    params.set('mute', '1');            // required for autoplay on most browsers
+    params.set('playsinline', '1');     // better on iOS
+    params.set('rel', '0');
+    params.set('modestbranding', '1');
+
+    // Improve compatibility: explicit origin + JS API
+    // NOTE: YouTube embeds may fail on "file://" because origin is "null".
+    // Running the site via a local server (http://localhost) fixes that.
+    const origin = (window.location && window.location.protocol !== 'file:')
+        ? window.location.origin
+        : 'http://localhost';
+    params.set('origin', origin);
+    params.set('enablejsapi', '1');
+
+    // Prefer privacy-enhanced domain (still works for normal videos)
+    const cleanBase = base.split('?')[0].replace('www.youtube.com/embed/', 'www.youtube-nocookie.com/embed/');
+
+    return `${cleanBase}?${params.toString()}`;
+}
+
+
+// Set preview thumbnails automatically (lazy, lightweight)
+function initPortfolioThumbnails() {
+    document.querySelectorAll('.project-item').forEach(item => {
+        const onclick = item.getAttribute('onclick') || '';
+        const urlMatch = onclick.match(/viewProject\('([^']+)'/);
+        const embedUrl = urlMatch ? urlMatch[1] : null;
+        const id = embedUrl ? getYouTubeIdFromEmbed(embedUrl) : null;
+        if (!id) return;
+
+        item.dataset.videoId = id;
+
+        const preview = item.querySelector('.project-video-preview');
+        if (!preview) return;
+
+        // YouTube thumbnail
+        preview.style.backgroundImage = `url(https://img.youtube.com/vi/${id}/hqdefault.jpg)`;
+
+        // Keep it simple: show a play button overlay
+        preview.innerHTML = `<div class="play-btn"><i class="fas fa-play"></i></div>`;
+    });
+}
+
+
+
+// Build a pool of client reviews from the Reviews section
+function getReviewsPool() {
+    const pool = [];
+    document.querySelectorAll('#reviewGrid .review-card').forEach(card => {
+        const quoteEl = card.querySelector('.review-text');
+        const authorEl = card.querySelector('.review-author');
+        const quote = (quoteEl ? quoteEl.textContent : '').trim();
+        const author = (authorEl ? authorEl.textContent : '').trim();
+        if (!quote) return;
+        pool.push({ quote, author });
+    });
+    return pool;
+}
+
+// Add hover overlays to portfolio cards (uses existing reviews)
+function initVideoReviewOverlays() {
+    const pool = getReviewsPool();
+    if (!pool.length) return;
+
+    const assigned = {}; // key -> review
+
+    function pickReviewForKey(key) {
+        if (assigned[key]) return assigned[key];
+        const idx = Math.floor(Math.random() * pool.length);
+        assigned[key] = pool[idx];
+        return assigned[key];
+    }
+
+    document.querySelectorAll('.project-item').forEach(item => {
+        // avoid duplicates
+        if (item.querySelector('.project-review-overlay')) return;
+
+        const key = item.getAttribute('data-review-key') || item.getAttribute('data-video-id') || item.dataset.videoId || 'default';
+        const r = pickReviewForKey(key);
+
+        // Keep it short and elegant
+        const q = String(r.quote || '').replace(/^"+|"+$/g, '').trim();
+        const short = (q.length > 120) ? (q.slice(0, 117) + '…') : q;
+
+        const overlay = document.createElement('div');
+        overlay.className = 'project-review-overlay';
+        overlay.innerHTML = `
+            <div class="stars">★★★★★</div>
+            <p>"${short}"</p>
+            ${r.author ? `<div class="project-review-author">${r.author}</div>` : ``}
+        `;
+        item.appendChild(overlay);
+    });
+}
+
+// Put featured items first in the grid (only affects visual ordering)
+function reorderFeaturedItems() {
+    const grid = document.getElementById('galleryGrid');
+    if (!grid) return;
+    const items = Array.from(grid.querySelectorAll('.project-item'));
+    const featured = items.filter(it => it.getAttribute('data-featured') === '1');
+    if (!featured.length) return;
+
+    const rest = items.filter(it => it.getAttribute('data-featured') !== '1');
+    grid.innerHTML = '';
+    [...featured, ...rest].forEach(it => grid.appendChild(it));
+}
+
+// Basic local tracking (no external services)
+function trackEvent(key, value) {
+    try {
+        const raw = localStorage.getItem(key);
+        const obj = raw ? JSON.parse(raw) : {};
+        obj[value] = (obj[value] || 0) + 1;
+        localStorage.setItem(key, JSON.stringify(obj));
+    } catch (e) {}
+}
+// Helpful: run `showPortfolioStats()` in console
+window.showPortfolioStats = function() {
+    try {
+        const opens = JSON.parse(localStorage.getItem('video_open_counts') || '{}');
+        const filters = JSON.parse(localStorage.getItem('filter_click_counts') || '{}');
+        console.log('Video opens:', opens);
+        console.log('Filter clicks:', filters);
+    } catch (e) {
+        console.log('No stats yet.');
+    }
+};
+
+// If opened as a local file (file://), some YouTube embeds may show Error 153.
+// Use any local server (e.g., VS Code Live Server) or host it on Netlify/Vercel/GitHub Pages.
+if (window.location && window.location.protocol === 'file:') {
+    try { console.warn('Tip: Open this page via http://localhost (Live Server). file:// may break YouTube embeds.'); } catch (e) {}
+}
+
+// Close modal on ESC
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && document.getElementById('projectModal').style.display === 'block') closeProject();
+});
+
+// Close modal on click outside video container
+document.getElementById('projectModal').addEventListener('click', function(e) {
+    if (e.target === this) closeProject();
+});
+
+// Deep-link support: #portfolio?type=youtube (or meta/realestate/shorts/all)
+function applyDeepLinkFilter() {
+    const hash = window.location.hash || '';
+    if (!hash.startsWith('#portfolio')) return;
+    const queryPart = hash.includes('?') ? hash.split('?')[1] : '';
+    const params = new URLSearchParams(queryPart);
+    const type = params.get('type');
+    if (type) {
+        filterGallery(type);
+        document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' });
+    }
+}
+
+
+        // Showreel (Hero)
+        const SHOWREEL_ID = 'r2neEz8ZAVw';
+        function openShowreel() {
+            viewProject(makeYouTubeEmbedUrl(SHOWREEL_ID, { autoplay: true, mute: true }), 'Radwan Studio — Agency Showreel');
+        }
+
+        // Helper: build embed URLs (supports autoplay/mute/loop)
+        function makeYouTubeEmbedUrl(videoId, opts = {}) {
+            const base = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId);
+            const params = new URLSearchParams();
+            if (opts.autoplay) params.set('autoplay', '1');
+            if (opts.mute) params.set('mute', '1');
+            params.set('playsinline', '1');
+            params.set('rel', '0');
+            params.set('modestbranding', '1');
+            if (opts.loop) {
+                params.set('loop', '1');
+                params.set('playlist', videoId);
+            }
+            return base + '?' + params.toString();
+        }
+
+        // Set YouTube thumbnail backgrounds (no iframe until user clicks)
+        function hydrateYouTubeThumbs() {
+            document.querySelectorAll('[data-video-id]').forEach(el => {
+                const id = el.getAttribute('data-video-id');
+                if (!id) return;
+                const url = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+                el.style.backgroundImage = `linear-gradient(to top, rgba(0,0,0,0.78), rgba(0,0,0,0.18)), url('${url}')`;
+                el.style.backgroundSize = 'cover';
+                el.style.backgroundPosition = 'center';
+            });
+        }
+
+        // Portfolio: show only first 4 by default on "All"
+        let workExpanded = false;
+        function applyWorkVisibility() {
+            const items = Array.from(document.querySelectorAll('.project-item'));
+            const activeBtn = document.querySelector('.filter-btn.active');
+            const activeType = activeBtn ? activeBtn.id.replace('btn-','') : 'all';
+            const seeMoreBtn = document.getElementById('seeMoreWorkBtn');
+
+            if (!seeMoreBtn) return;
+
+            // Filtered views: show all matching items, and hide "See More"
+            if (activeType !== 'all') {
+                seeMoreBtn.style.display = 'none';
+                items.forEach(it => {
+                    it.style.display = (it.dataset.type === activeType) ? 'block' : 'none';
+                });
+                return;
+            }
+
+            // "All Projects" view:
+            // - Show ONLY the 3 featured items by default
+            // - Show everything after clicking See More
+            const featured = items.filter(it => it.getAttribute('data-featured') === '1');
+            const defaultVisible = featured.length ? featured : items.slice(0, 3);
+
+            items.forEach(it => {
+                const shouldShow = workExpanded ? true : defaultVisible.includes(it);
+                it.style.display = shouldShow ? 'block' : 'none';
+            });
+
+            seeMoreBtn.style.display = workExpanded ? 'none' : 'inline-block';
+        }
+
+        function revealMoreWork() {
+            workExpanded = true;
+            applyWorkVisibility();
+            try { localStorage.setItem('rs_work_expanded', '1'); } catch(e){}
+        }
+
+        // Scroll Reveal
+        function reveal() {
+            document.querySelectorAll('.reveal').forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight - 50) el.classList.add('active');
+            });
+        }
+        
+// --- Portfolio hover reviews (pulls from existing Reviews section) ---
+function initPortfolioHoverReviews(){
+    const reviewCards = Array.from(document.querySelectorAll('#reviewGrid .review-card .review-text'))
+        .map(el => (el.textContent || '').trim())
+        .filter(Boolean);
+
+    const authors = Array.from(document.querySelectorAll('#reviewGrid .review-card .review-author'))
+        .map(el => (el.textContent || '').trim());
+
+    if (!reviewCards.length) return;
+
+    const items = Array.from(document.querySelectorAll('.project-item'));
+    items.forEach((item, idx) => {
+        // Create overlay once
+        if (item.querySelector('.project-review-overlay')) return;
+
+        const i = idx % reviewCards.length;
+        const quote = reviewCards[i];
+        const author = authors[i] || 'Client';
+
+        const overlay = document.createElement('div');
+        overlay.className = 'project-review-overlay';
+        overlay.innerHTML = `
+            <div class="overlay-stars">★★★★★</div>
+            <div class="overlay-quote">${quote}</div>
+            <div class="overlay-author">${author}</div>
+        `;
+        item.appendChild(overlay);
+    });
+}
+
+// Init thumbnails + deep-link filter
+        reorderFeaturedItems();
+        initPortfolioThumbnails();
+        initVideoReviewOverlays();
+        applyDeepLinkFilter();
+
+        
+        initPortfolioHoverReviews();
+window.addEventListener('scroll', reveal);
+        hydrateYouTubeThumbs();
+        try { if (localStorage.getItem('rs_work_expanded') === '1') { workExpanded = true; } } catch(e){}
+        applyWorkVisibility();
+        reveal();
+    </script>
+</body>
+</html>
